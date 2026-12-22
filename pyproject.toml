@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive-spatial-query-engine"
+version = "0.1.0"
+description = "Workload-aware exact spatial queries over 3D point clouds"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.12", "psutil>=5.9; sys_platform == 'win32'"]
+readme = "README.md"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
